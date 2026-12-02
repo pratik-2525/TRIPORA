@@ -31,3 +31,5 @@ Connect this repository to Vercel or Netlify. Use the Vite preset, build command
 ## Notes
 
 This is a frontend portfolio project. Trip records and wishlist items are stored in the browser with localStorage. Destination and package information is sample content. There is no live supplier inventory, booking, payment, account backend or authentication service connected.
+
+<!-- Automated production-build validation branch. -->
